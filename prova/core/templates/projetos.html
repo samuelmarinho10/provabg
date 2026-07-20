@@ -1,0 +1,65 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block estilo %}
+<link rel="stylesheet" href="{% static 'assets/css/styles.css' %}">
+<link rel="stylesheet" href="{% static 'assets/css/projetos.css' %}">
+{% endblock %}
+
+{% block conteudo %}
+<main class="container projetos-page">
+    <h1>Projetos</h1>
+
+    <!-- Filtro de busca -->
+    <form class="busca" role="search" onsubmit="return false">
+      <input type="search" placeholder="Buscar projeto..." aria-label="Buscar projeto">
+      <button type="submit" class="btn-primary">Buscar</button>
+    </form>
+
+    <!-- Lista de projetos -->
+    <ul class="lista">
+      <li class="proj">
+        <div class="proj-foto" aria-hidden="true"></div>
+        <div class="proj-info">
+          <h2>Projeto Um</h2>
+          <p>Breve descrição do projeto, tecnologias usadas e o que foi construído.</p>
+          <p class="proj-meta">
+            <span>📅 Jan 2025 – Mar 2025</span>
+            <span>📍 Natal, RN</span>
+          </p>
+        </div>
+      </li>
+      <li class="proj">
+        <div class="proj-foto" aria-hidden="true"></div>
+        <div class="proj-info">
+          <h2>Projeto Dois</h2>
+          <p>Breve descrição do projeto, tecnologias usadas e o que foi construído.</p>
+          <p class="proj-meta">
+            <span>📅 Abr 2025 – Jul 2025</span>
+            <span>📍 Remoto</span>
+          </p>
+        </div>
+      </li>
+      <li class="proj">
+        <div class="proj-foto" aria-hidden="true"></div>
+        <div class="proj-info">
+          <h2>Projeto Três</h2>
+          <p>Breve descrição do projeto, tecnologias usadas e o que foi construído.</p>
+          <p class="proj-meta">
+            <span>📅 Ago 2025 – Dez 2025</span>
+            <span>📍 Mossoró, RN</span>
+          </p>
+        </div>
+      </li>
+    </ul>
+
+    <!-- Paginação -->
+    <nav class="paginacao" aria-label="Paginação">
+      <a href="#" aria-label="Página anterior">‹</a>
+      <a href="#" class="ativo" aria-current="page">1</a>
+      <a href="#">2</a>
+      <a href="#">3</a>
+      <a href="#" aria-label="Próxima página">›</a>
+    </nav>
+  </main>
+{% endblock %}
